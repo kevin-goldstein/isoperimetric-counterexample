@@ -30,14 +30,21 @@ where $J$ is the common value of the three equal angular momenta (in general $J_
 
 ## The two examples
 
-Both examples are Chow's rotating black holes [[3]](#references) in the $U(1)^2$ truncation of seven-dimensional $SO(5)$ gauged supergravity, with equal electric charges and three equal rotation parameters $a_i=a$. The parameters are $(r_+, a, q, g)$:
+Both examples are Chow's rotating black holes [[3]](#references) in the $U(1)^2$ truncation of seven-dimensional $SO(5)$ gauged supergravity, with equal electric charges and three equal rotation parameters $a_i=a$. Both are evaluated at $r_+=1$:
 
-| Example | $r_+$ | $a$ | $q$ | $g$ | $\mathcal{R}$ | RII | $u$ | $\mathcal{R}^6$ | $f(u)$ | Intermediate |
-|---|---|---|---|---|---|---|---|---|---|---|
-| A | $1$ | $1/10$ | $1$ | $\dfrac{1}{1000(24-10\cdot 2^{1/5})}$ | $0.897$ | **violated** | $0.0077$ | $0.520$ | $1.000$ | **violated** |
-| B | $1$ | $1$ | $1/100$ | $10^{-4}$ | $1.009$ | satisfied | $0.375$ | $1.054$ | $1.056$ | **violated** |
+| Example | $a$ | $q$ | $g$ |
+|---|---|---|---|
+| A | $1/10$ | $1$ | $1/\big(1000(24-10\cdot 2^{1/5})\big)\approx 7.99\times10^{-5}$ |
+| B | $1$ | $1/100$ | $10^{-4}$ |
 
-Here $f(u)=(1-u)^{-2/5}(1+\tfrac{2}{3}u)^{-3/5}$, and the intermediate inequality is $\mathcal{R}^6\ge f(u)$. Example A violates both inequalities by a wide margin. Example B satisfies the original RII but violates the intermediate inequality, by about $0.2\%$.
+The two inequalities are $\mathcal{R}\ge1$ (RII) and $\mathcal{R}^6\ge f(u)$ (intermediate), where $f(u)=(1-u)^{-2/5}(1+\tfrac{2}{3}u)^{-3/5}$:
+
+| Example | $\mathcal{R}$ | RII | $u$ | $\mathcal{R}^6$ | $f(u)$ | Intermediate |
+|---|---|---|---|---|---|---|
+| A | $0.897$ | **violated** | $0.0077$ | $0.520$ | $1.000$ | **violated** |
+| B | $1.009$ | satisfied | $0.375$ | $1.054$ | $1.056$ | **violated** |
+
+Example A violates both inequalities by a wide margin. Example B satisfies the original RII but violates the intermediate inequality, by about $0.2\%$.
 
 ## What the code establishes
 
