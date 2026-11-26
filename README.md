@@ -41,7 +41,7 @@ Here $f(u)=(1-u)^{-2/5}(1+\tfrac{2}{3}u)^{-3/5}$, and the intermediate inequalit
 
 ## What the code establishes
 
-The margins in the table are not delicate: once $V$ and $S$ are known, any reasonable precision gives the sign of $\mathcal{R}-1$. A counterexample stands or falls on whether those inputs are correct and whether the solution is a genuine black hole. The code addresses these points.
+The margins in the table are not delicate. Even the smallest, about $0.2\%$ for example B, is far above numerical error, so once $V$, $S$, $M$ and $J$ are known, any reasonable precision gives the signs. A counterexample stands or falls on whether those inputs are correct and whether the solution is a genuine black hole. The code addresses these points.
 
 - **The thermodynamic volume is correct.** The volume contains a $1/g$ pole allowed by the seven-dimensional self-duality condition, and this pole drives the violation. `verify_benchmarks.py` checks the extended first law and the Smarr relation at 100 digits. This tests the closed-form $V$ independently of its derivation.
 - **The solutions are regular black holes.** `exact_bounds.py` proves, with exact rational arithmetic, that $M$, $T$ and $V$ are positive. It also proves that the expansions of the radial function $F$ and the angular function $\mathcal{N}$ about the horizon have strictly positive coefficients (apart from the constant term of $F$, which vanishes there). Together with $m,\Xi,H,\mathcal{D}>0$, this establishes a simple outermost horizon and $g^{tt}<0$ throughout the exterior. The time coordinate is then a global time function, so there are no closed causal curves outside the horizon.
