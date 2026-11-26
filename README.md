@@ -32,12 +32,12 @@ where $J$ is the common value of the three equal angular momenta (in general $J_
 
 Both examples are Chow's rotating black holes [[3]](#references) in the $U(1)^2$ truncation of seven-dimensional $SO(5)$ gauged supergravity, with equal electric charges and three equal rotation parameters $a_i=a$. The parameters are $(r_+, a, q, g)$:
 
-| Example | $r_+$ | $a$ | $q$ | $g$ | $\mathcal{R}$ | $\mathcal{R}\ge 1$? |
-|---|---|---|---|---|---|---|
-| A | $1$ | $1/10$ | $1$ | $\dfrac{1}{1000(24-10\cdot 2^{1/5})}$ | $0.897$ | **violated** |
-| B | $1$ | $1$ | $1/100$ | $10^{-4}$ | $1.009$ | satisfied |
+| Example | $r_+$ | $a$ | $q$ | $g$ | $\mathcal{R}$ | RII | $u$ | $\mathcal{R}^6$ | $f(u)$ | Intermediate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A | $1$ | $1/10$ | $1$ | $\dfrac{1}{1000(24-10\cdot 2^{1/5})}$ | $0.897$ | **violated** | $0.0077$ | $0.520$ | $1.000$ | **violated** |
+| B | $1$ | $1$ | $1/100$ | $10^{-4}$ | $1.009$ | satisfied | $0.375$ | $1.054$ | $1.056$ | **violated** |
 
-The intermediate inequality is violated in both examples.
+Here $f(u)=(1-u)^{-2/5}(1+\tfrac{2}{3}u)^{-3/5}$, and the intermediate inequality is $\mathcal{R}^6\ge f(u)$. Example A violates both inequalities by a wide margin. Example B satisfies the original RII but violates the intermediate inequality, by about $0.2\%$.
 
 ## What the code establishes
 
@@ -53,10 +53,17 @@ The exact interval arithmetic is therefore a stronger guarantee than the inequal
 ## Running the code
 
 ```bash
-python3 exact_bounds.py
 pip install -r requirements.txt
+python3 exact_bounds.py
 python3 verify_benchmarks.py
+python3 figure1/make_violation_region.py
 ```
+
+| Path | Purpose | Dependencies |
+|---|---|---|
+| `exact_bounds.py` | Exact certificates for examples A and B | standard library only |
+| `verify_benchmarks.py` | High-precision thermodynamics, Kerr–AdS comparator, response functions | `mpmath` |
+| `figure1/` | Figure 1 of the paper, with exact regularity certificates for both panels | `numpy`, `scipy`, `matplotlib` |
 
 ### `exact_bounds.py`
 
@@ -78,6 +85,28 @@ This script requires `mpmath` (tested with 1.4.1) and runs at 100 decimal digits
 - computes response functions with explicit constraints
 
 The heat capacities fix each of the three equal angular momenta $J_i$ and the combined charge $Q$. In addition, $C_V$ fixes $V$ and $C_P$ fixes $g$. The compressibility fixes $S$, all $J_i$ and $Q$ while $g$ varies. Nonlinear, constraint-preserving centred paths check the derivatives independently. The scaled Jacobian condition estimates and all residuals are recorded.
+
+### `figure1/`
+
+`make_violation_region.py` produces Figure 1 of the paper, `violation_region.pdf`, together with a PNG preview. It imports `second_panel.py`, which must sit in the same directory. Both scripts write their outputs next to themselves, so the figure can be regenerated from any working directory. A full run takes a few seconds.
+
+![Figure 1](figure1/violation_region.png)
+
+- **Panel (a)** shows the $(\alpha,h)$ plane at $e=q=1$ and $r_+=1$, with the regions $V<0$ and $\mathcal{R}<1$ and example A marked. Here $\alpha=a/r_+$ and $h=gr_+$.
+- **Panel (b)** shows the intermediate bound at $e=0.01$, with example B marked.
+
+The boundaries are located numerically (601 samples in $\alpha$, refined with Brent's method). The regularity claims, however, do not rest on the sampling. Exact rational interval arithmetic proves that the **entire** displayed rectangle in each panel has $M,T>0$, a simple outermost horizon and a global time function in the exterior. For panel (b) it also proves $V>0$, $0<u<1$ and $\mathcal{R}>1$, using 600 contiguous strips that cover the rectangle. The bounds are recorded in `regularity_certificate.json` and `second_panel_certificate.json`.
+
+The figure outputs are:
+
+| File | Contents |
+|---|---|
+| `violation_region.pdf`, `.png` | The figure (vector) and a 220 dpi preview |
+| `violation_boundaries.csv`, `second_panel_boundaries.csv` | Sampled boundary curves |
+| `regularity_certificate.json`, `second_panel_certificate.json` | Exact interval bounds over each rectangle |
+| `figure_facts.json`, `second_panel_facts.json` | Parameters and summary checks |
+
+The committed outputs were checked to be reproduced byte-for-byte with numpy 2.5, scipy 1.18 and matplotlib 3.11. More detail is in `figure1/README.txt` and `figure1/second_panel_README.txt`.
 
 ## A note on stability
 

@@ -1,0 +1,104 @@
+{
+  "e": 1.0,
+  "displayed_alpha": [
+    0.03,
+    0.8
+  ],
+  "displayed_h": [
+    1e-07,
+    0.1
+  ],
+  "c_minus": 0.041666666666666664,
+  "c_plus": 0.974627616660446,
+  "c_rho_half": 0.07991678137669436,
+  "boundary_samples": 601,
+  "classification_mesh_shape": [
+    901,
+    601
+  ],
+  "sampled_crossings_per_column": {
+    "V=0": 1,
+    "R=1": 1
+  },
+  "global_root_count_claim": false,
+  "whole_rectangle_regular": true,
+  "minimum_interval_lower_bounds": {
+    "Xi": 0.9936,
+    "m": 0.45015121536452,
+    "D_at_horizon": 1.951502430729,
+    "M_over_pi2": 0.7785425772356753,
+    "F_y1": 1.36244910160544,
+    "F_y2": 3.00270000000008,
+    "F_y3": 1.00000000000004,
+    "F_y4": 1e-14,
+    "N_y0": 3.8083617371411953,
+    "N_y1": 6.045447395453847,
+    "N_y2": 7.343514472165841,
+    "N_y3": 11.92637704978,
+    "N_y4": 11.54159775,
+    "N_y5": 5.30652,
+    "N_y6": 0.9936
+  },
+  "example_A": {
+    "alpha": 0.1,
+    "e": 1,
+    "h": 7.991678137669438e-05
+  },
+  "example_B": {
+    "alpha": 1.0,
+    "e": 0.01,
+    "h": 0.0001
+  },
+  "panel_b": {
+    "fixed_e": 0.01,
+    "displayed_alpha": [
+      0.85,
+      1.15
+    ],
+    "displayed_h": [
+      2e-05,
+      0.001
+    ],
+    "benchmark_B": {
+      "V_over_pi3": 2.133173216802692,
+      "u": 0.37521570278375843,
+      "R30": 1.3004450733733086,
+      "gap": -0.008181644643850738,
+      "R6": 1.053946103910022,
+      "R": 1.0087953393530982
+    },
+    "benchmark_B_coordinates": {
+      "alpha": 1.0,
+      "h": 0.0001,
+      "e": 0.01
+    },
+    "boundary_samples": 601,
+    "sampled_crossings_per_column": 1,
+    "global_root_count_claim": false,
+    "whole_rectangle_regular": true,
+    "whole_rectangle_positive_volume": true,
+    "whole_rectangle_R_gt_one": true,
+    "whole_rectangle_u_in_unit_interval": true,
+    "minimum_interval_lower_bounds": {
+      "Xi": 0.9999986775,
+      "D_at_horizon": 5.120662113531123,
+      "m": 2.5553279817491124,
+      "M_over_pi2": 1.6016056725665488,
+      "J_over_pi2": 0.5440687910241399,
+      "V_over_pi3": 1.2026532376707229,
+      "u": 0.3003549613248026,
+      "R30": 1.075593917653751,
+      "F_y1": 3.65082249513231,
+      "F_y2": 5.167500005635407,
+      "F_y3": 1.000000002467,
+      "F_y4": 4e-10,
+      "N_y0": 26.221180480953034,
+      "N_y1": 83.10972064639631,
+      "N_y2": 111.76204808170365,
+      "N_y3": 84.55405280598835,
+      "N_y4": 38.29213684868842,
+      "N_y5": 9.611642793720579,
+      "N_y6": 0.9999986775
+    }
+  }
+}
