@@ -2,7 +2,7 @@
 
 Code accompanying
 
-> K. Goldstein, V. Jejjala and S. Nampuri, *Compact AdS<sub>7</sub> black holes with arbitrarily small isoperimetric ratio* (arXiv reference to be added),
+> K. Goldstein, V. Jejjala and S. Nampuri, *AdS<sub>7</sub> black holes with arbitrarily small isoperimetric ratio* (arXiv reference to be added),
 
 which gives a counterexample to the reverse isoperimetric inequality conjectured by Cvetič, Gibbons, Kubizňák and Pope [[1]](#references).
 
