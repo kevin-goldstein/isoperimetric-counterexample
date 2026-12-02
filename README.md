@@ -136,13 +136,14 @@ which is positive for $q/r_+^4 > 1/6$, so the sign of $C_Q$ is not universally n
 If you use this code, please cite the accompanying paper:
 
 ```bibtex
-@article{Goldstein:2026isoperimetric,
-    author        = "Goldstein, Kevin and Jejjala, Vishnu and Nampuri, Suresh",
-    title         = "{AdS$_7$ black holes with arbitrarily small isoperimetric ratio}",
-    eprint        = "2612.00142",
+@article{Goldstein:2026zsp,
+    author = "Goldstein, Kevin and Jejjala, Vishnu and Nampuri, Suresh",
+    title = "{AdS$_\mathbf{7}$ black holes with arbitrarily small isoperimetric ratio}",
+    eprint = "2612.00142",
     archivePrefix = "arXiv",
-    primaryClass  = "hep-th",
-    year          = "2026"
+    primaryClass = "hep-th",
+    month = "11",
+    year = "2026"
 }
 ```
 
