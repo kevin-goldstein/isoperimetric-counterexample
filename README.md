@@ -2,7 +2,7 @@
 
 Code accompanying
 
-> K. Goldstein, V. Jejjala and S. Nampuri, *Compact AdS<sub>7</sub> black holes with arbitrarily small isoperimetric ratio*, [arXiv:2612.00142](https://arxiv.org/abs/2612.00142) [hep-th],
+> K. Goldstein, V. Jejjala and S. Nampuri, *AdS<sub>7</sub> black holes with arbitrarily small isoperimetric ratio*, [arXiv:2612.00142](https://arxiv.org/abs/2612.00142) [hep-th],
 
 which gives a counterexample to the reverse isoperimetric inequality conjectured by Cvetič, Gibbons, Kubizňák and Pope [[1]](#references).
 
@@ -138,15 +138,13 @@ If you use this code, please cite the accompanying paper:
 ```bibtex
 @article{Goldstein:2026isoperimetric,
     author        = "Goldstein, Kevin and Jejjala, Vishnu and Nampuri, Suresh",
-    title         = "{Compact AdS$_7$ black holes with arbitrarily small isoperimetric ratio}",
+    title         = "{AdS$_7$ black holes with arbitrarily small isoperimetric ratio}",
     eprint        = "2612.00142",
     archivePrefix = "arXiv",
     primaryClass  = "hep-th",
     year          = "2026"
 }
 ```
-
-Once the paper is listed on INSPIRE, its BibTeX export (with the canonical citation key) can replace this entry.
 
 ## License
 
